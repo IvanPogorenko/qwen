@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header id="header">
+        <div class="container">
+            <h1>Название магазина</h1>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#cart">Корзина</a>
+                <a href="#favourites">Избранное</a>
+                <a href="#login" id="loginLink">Войти</a>
+                <a href="#register" id="registerLink">Регистрация</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Информационный блок "О магазине" -->
+    <section class="info-block" id="about">
+        <div class="container">
+            <h2>О магазине</h2>
+            <p>Наш интернет-магазин предлагает качественные товары по доступным ценам.</p>
+        </div>
+    </section>
+
+    <!-- Информационный блок "Преимущества" -->
+    <section class="info-block" id="features">
+        <div class="container">
+            <h2>Преимущества</h2>
+            <div class="feature-item">
+                <h3>Быстрая доставка</h3>
+                <p>Мы доставляем товары в кратчайшие сроки.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Качественные товары</h3>
+                <p>Все наши товары проходят строгий контроль качества.</p>
+            </div>
+            <div class="feature-item">
+                <h3>Удобный интерфейс</h3>
+                <p>Наши каталоги и формы удобны для использования.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <div class="filter-sort">
+                <input type="text" id="searchInput" placeholder="Поиск...">
+                <select id="sortSelect">
+                    <option value="name">По названию</option>
+                    <option value="price">По цене</option>
+                </select>
+            </div>
+            <div class="product-grid" id="productGrid"></div>
+        </div>
+    </section>
+
+    <!-- Корзина -->
+    <section class="cart" id="cart">
+        <div class="container">
+            <h2>Корзина</h2>
+            <div class="cart-items" id="cartItems"></div>
+            <p class="total-price">Итог: 0 руб.</p>
+        </div>
+    </section>
+
+    <!-- Избранное -->
+    <section class="favourites" id="favourites">
+        <div class="container">
+            <h2>Избранное</h2>
+            <div class="favourite-items" id="favouriteItems"></div>
+        </div>
+    </section>
+
+    <!-- Форма авторизации -->
+    <section class="login-form" id="login">
+        <div class="container">
+            <h2>Войти</h2>
+            <input type="text" id="loginUsername" placeholder="Логин/Email">
+            <input type="password" id="loginPassword" placeholder="Пароль">
+            <button id="loginButton">Войти</button>
+        </div>
+    </section>
+
+    <!-- Форма регистрации -->
+    <section class="register-form" id="register">
+        <div class="container">
+            <h2>Регистрация</h2>
+            <input type="text" id="registerName" placeholder="Имя">
+            <input type="email" id="registerEmail" placeholder="Email">
+            <input type="password" id="registerPassword" placeholder="Пароль">
+            <input type="password" id="registerConfirmPassword" placeholder="Подтвердите пароль">
+            <button id="registerButton">Зарегистрироваться</button>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer id="footer">
+        <div class="container">
+            <p>&copy; 2023 Название магазина. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
